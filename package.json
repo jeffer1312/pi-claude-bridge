@@ -22,7 +22,8 @@
     "claude-ui-extras.ts",
     "claude-todo.ts",
     "README.md",
-    "themes/"
+    "themes/",
+    "extras/"
   ],
   "pi": {
     "extensions": [

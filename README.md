@@ -34,6 +34,15 @@ Dev local: symlink do `claude-bridge.ts` em `~/.pi/agent/extensions/`.
 }
 ```
 
+## extras/ (não ativadas por padrão)
+
+Extensões avulsas que completam a experiência Claude no pi — versionadas aqui, mas **fora** do `pi.extensions`: instalar o pacote não as ativa. Pra usar, symlink em `~/.pi/agent/extensions/`:
+
+- `claude-hooks-adapter.ts` — roda os hooks do `~/.claude/settings.json` nos eventos do pi (PreToolUse/PostToolUse/SessionStart/UserPromptSubmit/Stop). Defaults opinados: allowlist embutida assume hooks em `~/.claude/hooks/`, `~/Projetos/skills/` e `rtk hook`; sobreponha em `~/.pi/agent/claude-hooks-adapter.json`.
+- `no-user-box.ts` — mensagem do usuário estilo Claude Code (sem caixa, com imagem inline).
+- `git-checkpoint.ts` — `/rewind` com checkpoints git.
+- `fullscreen-tui.ts` — `/fullscreen-on|off`.
+
 ## Comandos
 
 - `/claude-bridge` — resync manual + status (contagens, tools sem equivalente, conflitos pulados).
