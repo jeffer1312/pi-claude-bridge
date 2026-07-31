@@ -1,0 +1,45 @@
+{
+  "name": "pi-claude-bridge",
+  "version": "0.1.0",
+  "description": "Ponte Claude Code -> pi: materializa agents, commands e skills de plugin do ~/.claude como recursos nativos do pi, sem tocar nos originais e sem prender a modelo",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi",
+    "pi-package",
+    "pi-coding-agent",
+    "claude",
+    "claude-code",
+    "subagents",
+    "bridge"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffer1312/pi-claude-bridge.git"
+  },
+  "files": [
+    "claude-bridge.ts",
+    "claude-ui-extras.ts",
+    "claude-todo.ts",
+    "README.md",
+    "themes/"
+  ],
+  "pi": {
+    "extensions": [
+      "./claude-bridge.ts",
+      "./claude-ui-extras.ts",
+      "./claude-todo.ts"
+    ],
+    "themes": [
+      "./themes"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}
