@@ -1,0 +1,58 @@
+{
+  "theme": "custom-dark",
+  "themeAdaptive": true,
+  "diffTheme": "github-dark",
+  "editorPaddingX": 1,
+  "outputPad": 1,
+  "defaultThinkingLevel": "high",
+  "hideThinkingBlock": true,
+  "skills": [
+    "~/.claude/skills",
+    "~/.pi/agent/skills-bridge"
+  ],
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-subagents",
+    "npm:pi-claude-oauth-adapter",
+    "npm:pi-claude-code-ui",
+    "git:github.com/EmilioAK/pi-claude-style-scroll",
+    "git:github.com/jeffer1312/pi-claude-bridge",
+    {
+      "source": "npm:pi-code",
+      "extensions": [
+        "extensions/claude-rules.ts",
+        "extensions/commands.ts",
+        "extensions/context-imports.ts",
+        "extensions/memory.ts",
+        "extensions/notify.ts",
+        "extensions/output-styles.ts",
+        "extensions/plan-mode/index.ts",
+        "extensions/question.ts",
+        "extensions/mcp.ts"
+      ]
+    }
+  ],
+  "toolBackground": "border",
+  "readOutputMode": "summary",
+  "searchOutputMode": "count",
+  "mcpOutputMode": "summary",
+  "bashOutputMode": "opencode",
+  "previewLines": 8,
+  "bashCollapsedLines": 10,
+  "diffCollapsedLines": 24,
+  "groupToolCalls": true,
+  "liveToolPreview": true,
+  "liveToolPreviewLines": 5,
+  "extraToolOutputExpanded": false,
+  "expandedPreviewMaxLines": 4000,
+  "extraExpandedPreviewMaxLines": 12000,
+  "treeFilterMode": "no-tools",
+  "terminal": {
+    "showImages": true,
+    "imageWidthCells": 80
+  },
+  "images": {
+    "autoResize": true,
+    "blockImages": false
+  }
+}

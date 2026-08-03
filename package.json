@@ -23,7 +23,8 @@
     "claude-todo.ts",
     "README.md",
     "themes/",
-    "extras/"
+    "extras/",
+    "share/"
   ],
   "pi": {
     "extensions": [
