@@ -1,7 +1,7 @@
 {
   "name": "pi-claude-bridge",
   "version": "0.1.0",
-  "description": "Ponte Claude Code -> pi: materializa agents, commands e skills de plugin do ~/.claude como recursos nativos do pi, sem tocar nos originais e sem prender a modelo",
+  "description": "Aparencia do Claude Code no pi: titulo do terminal, mensagem sem caixa, fullscreen e temas. A ponte de agents/commands/skills, hooks e /rewind mora no Hangar (scripts/pi)",
   "type": "module",
   "license": "MIT",
   "keywords": [
@@ -18,9 +18,7 @@
     "url": "git+https://github.com/jeffer1312/pi-claude-bridge.git"
   },
   "files": [
-    "claude-bridge.ts",
     "claude-ui-extras.ts",
-    "claude-todo.ts",
     "README.md",
     "themes/",
     "extras/",
@@ -28,9 +26,7 @@
   ],
   "pi": {
     "extensions": [
-      "./claude-bridge.ts",
-      "./claude-ui-extras.ts",
-      "./claude-todo.ts"
+      "./claude-ui-extras.ts"
     ],
     "themes": [
       "./themes"
